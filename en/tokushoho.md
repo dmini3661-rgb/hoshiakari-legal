@@ -7,7 +7,7 @@ Effective date: November 28, 2026
 | Item | Details |
 |---|---|
 | Seller | Will be disclosed without delay upon request. |
-| Person in charge | Will be disclosed without delay upon request. |
+| Person in charge | Hiroyuki Noguchi |
 | Address | Will be disclosed without delay upon request. |
 | Phone number | Will be disclosed without delay upon request. |
 | How to request disclosure | Please contact us at the email address below. We'll reply by email without delay. |
