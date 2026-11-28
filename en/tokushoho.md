@@ -6,7 +6,7 @@ Effective date: November 28, 2026
 
 | Item | Details |
 |---|---|
-| Seller | Will be disclosed without delay upon request. |
+| Seller | Hiroyuki Noguchi (individual) |
 | Person in charge | Hiroyuki Noguchi |
 | Address | Will be disclosed without delay upon request. |
 | Phone number | Will be disclosed without delay upon request. |
