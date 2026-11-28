@@ -4,7 +4,7 @@ App: Hoshiakari
 
 Effective date: November 28, 2026
 
-| | |
+| Item | Details |
 |---|---|
 | Seller | Will be disclosed without delay upon request. |
 | Person in charge | Will be disclosed without delay upon request. |
